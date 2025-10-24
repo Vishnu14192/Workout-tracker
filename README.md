@@ -7,7 +7,7 @@ This project was built for learning React fundamentals — including components,
 
 ## 🚀 Live Demo
 
-👉 [https://brogram.netlify.app](https://brogram.netlify.app) *(Example — your actual URL after deployment)*
+👉 [LINK](https://daily-workout-tracker.netlify.app/) 
 
 ---
 
